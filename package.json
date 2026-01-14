@@ -1,0 +1,12 @@
+{
+  "name": "orifit-store",
+  "version": "1.0.0",
+  "description": "OriFit Store Frontend",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build required for static site'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
